@@ -1,0 +1,6 @@
+{
+  "name": "RotaSabores",
+  "description": "Marketplace colaborativo de entregas intermunicipais de gastronomia regional com cálculo transparente de taxas e rastreamento GPS em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
